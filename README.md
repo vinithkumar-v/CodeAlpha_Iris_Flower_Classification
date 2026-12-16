@@ -1,81 +1,172 @@
-# 🌸 Iris Flower Classification
+# 🌸 Iris Flower Classification – AI Classifier
 
-## Project Overview
-Iris Flower Classification is a Machine Learning project developed using Python and Streamlit. It predicts the species of Iris flowers based on sepal and petal measurements.
+A Machine Learning-based web application that predicts the species of an Iris flower using its physical measurements. Built with Python, Scikit-learn and Streamlit.
 
-## Objectives
-- Develop an interactive flower classification application.
-- Implement multiple Machine Learning algorithms.
-- Compare model performance using accuracy.
-- Predict flower species from user inputs.
-- Visualize classification results.
+## 📌 Project Overview
 
-## Machine Learning Algorithms
-- Decision Tree
-- Random Forest
+The Iris Flower Classification project uses machine learning algorithms to classify Iris flowers into three species based on four important measurements:
+
+- Sepal Length (cm)
+- Sepal Width (cm)
+- Petal Length (cm)
+- Petal Width (cm)
+
+The application provides an interactive dashboard where users can enter flower measurements, select a classification model and obtain predictions with estimated probabilities.
+
+## 🎯 Objectives
+
+- Build a machine learning model for Iris flower classification.
+- Compare different classification algorithms.
+- Develop an interactive web application using Streamlit.
+- Visualize model performance and dataset insights.
+- Provide an easy-to-use flower prediction interface.
+
+## 🌺 Iris Flower Species
+
+The application identifies three Iris species:
+
+1. Iris Setosa
+2. Iris Versicolor
+3. Iris Virginica
+
+## 🤖 Machine Learning Algorithms
+
+The project explores three classification algorithms:
+
+- Decision Tree Classifier
+- Random Forest Classifier
 - Logistic Regression
 
-## Features
-- Interactive Streamlit web application
-- Machine Learning model selection
-- Model accuracy comparison dashboard
-- Best model identification
-- Iris species prediction
-- Input measurement validation
-- Prediction probability display
-- Species distribution chart
-- Confusion matrix
-- Prediction history
-- CSV download of prediction history
+Model performance can be compared using accuracy scores and confusion matrices.
 
-## Iris Species
-The application predicts:
-- Iris-setosa
-- Iris-versicolor
-- Iris-virginica
+## ✨ Key Features
 
-## Technologies Used
-- Python
-- Pandas
-- Scikit-learn
-- Matplotlib
-- Seaborn
-- Streamlit
+- Interactive Streamlit dashboard.
+- Multiple machine learning model options.
+- Four flower measurement inputs.
+- Automatic Iris species prediction.
+- Estimated prediction probabilities.
+- Flower illustrations with measurement indicators.
+- Species distribution visualization.
+- Model accuracy comparison.
+- Confusion matrix visualization.
+- Prediction history.
+- Download prediction history as CSV.
+- Option to clear prediction history.
 
-## Dataset
-The project uses the Iris dataset containing flower measurements and species labels.
+## 📊 Dataset
 
-## How to Run
+**Dataset:** Iris Flower Dataset
 
-1. Install Python.
-2. Clone or download the repository.
-3. Install dependencies:
+The dataset contains measurements of Iris flowers belonging to three different species.
 
-   `pip install -r requirements.txt`
+**Input Features:**
+- Sepal Length
+- Sepal Width
+- Petal Length
+- Petal Width
 
-4. Run the Streamlit application:
+**Target Variable:** Species
 
-   `python -m streamlit run app.py`
+Dataset location: `dataset/Iris.csv`
 
-5. Open the displayed local URL in your browser.
+## 🛠️ Technologies Used
 
-## Project Structure
+| Technology | Purpose |
+|---|---|
+| Python | Programming language |
+| Pandas | Data manipulation |
+| NumPy | Numerical operations |
+| Scikit-learn | Machine learning |
+| Streamlit | Web application |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+
+## 📁 Project Structure
 
 ```text
 CodeAlpha_Iris_Flower_Classification/
+│
+├── dataset/
+│   └── Iris.csv
+│
 ├── app.py
-├── README.md
+├── main.py
 ├── requirements.txt
-├── .gitignore
-└── dataset/
-    └── Iris.csv
+├── README.md
+└── .gitignore
 ```
 
-## Internship
-CodeAlpha Internship Project
+## ⚙️ Installation and Setup
 
-## Future Enhancements
-- Cross-validation model evaluation
-- Online deployment
-- Enhanced prediction explanations
-- Additional classification algorithms
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/vinithkumar-v/CodeAlpha_Iris_Flower_Classification.git
+```
+
+### 2. Navigate to the Project Folder
+
+```bash
+cd CodeAlpha_Iris_Flower_Classification
+```
+
+### 3. Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### 4. Activate the Virtual Environment
+
+For Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+### 5. Install Required Libraries
+
+```bash
+pip install -r requirements.txt
+```
+
+### 6. Run the Application
+
+```bash
+python -m streamlit run app.py
+```
+
+The application will open in your default web browser.
+
+## 📈 Model Evaluation
+
+The project evaluates classification performance using:
+
+- Accuracy Score
+- Confusion Matrix
+- Model Accuracy Comparison
+
+These evaluation methods help compare the performance of the selected machine learning algorithms.
+
+## 🔮 Future Enhancements
+
+- Cross-validation for improved model evaluation.
+- Online deployment of the application.
+- Enhanced prediction explanations.
+- Additional classification algorithms.
+- Improved visualization and user experience.
+
+## 👨‍💻 Author
+
+**Vinith Kumar V**
+
+B.E. – Computer Science and Engineering (Data Science)
+
+## 🏢 Internship
+
+Developed as part of the **CodeAlpha Data Science Internship**.
+
+## 📜 License
+
+This project is intended for educational and learning purposes.
